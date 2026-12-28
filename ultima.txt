@@ -1,8 +1,8 @@
 MultiPlayer programa 1
-version=2.0.2
-archivo=MultiPlayer-2.0.2.bin
-largo=1810880
-sha256=3d4a0b9e5afebe6ab109125e5937a71eab170551c8104896222cb6efbc894b6f
+version=2.0.3
+archivo=MultiPlayer-2.0.3.bin
+largo=1812480
+sha256=f236a20ff2ebe069ea04f3c715d9525bcd9532bf85bbcafb55ccf1f5d0cdf0dd
 para=*
 aviso=https://ntfy.sh/multiplayer-384adb291ed8dac69b6cfb71
-firma=b889acacfd906fdf3d11cf44776884ab90d4e9f56d40af36dc1dbb86f14cf0f85eaee7317a43d005b38c1de0daf44aca0046e57d6ea1b057c3609aa5a8cb2801
+firma=d935888e128c4888e210c7ccee198c317d627b767a011712f8550d61b353f14d6b1b6151d489fc0e9ada241c2acf33d7e712a965f7e8c6ffcc3105cb8cc1540e
